@@ -1,4 +1,11 @@
 [[movies]]
+index = 1214
+name = "你能看到一切"
+date = "2026-12-06"
+score = 3
+url = "https://neodb.social/movie/6rFLomKp9MIZkZGT8up9ff"
+
+[[movies]]
 index = 1213
 name = "大都会"
 date = "2026-11-12"
