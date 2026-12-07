@@ -1,0 +1,8 @@
+name = "films"
+compatibility_date = "2026-12-07"
+
+[build]
+command = "bash ./build.sh"
+
+[assets]
+directory = "./public"
