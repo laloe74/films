@@ -1,4 +1,18 @@
 [[movies]]
+index = 1217
+name = "神秘河"
+date = "2026-12-31"
+score = 4
+url = "https://neodb.social/movie/3o4GKowcLpawEpvDYxKKGk"
+
+[[movies]]
+index = 1216
+name = "日月精忠"
+date = "2026-12-31"
+score = 4
+url = "https://neodb.social/movie/6R7bGMtMCdOKknW6cYhbEY"
+
+[[movies]]
 index = 1215
 name = "复仇者联盟5"
 date = "2026-12-23"
