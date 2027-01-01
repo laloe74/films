@@ -1,4 +1,11 @@
 [[movies]]
+index = 1218
+name = "沙丘3"
+date = "2027-01-01"
+score = 3
+url = "https://neodb.social/movie/40s6m9G95FL9qOas70jW7j"
+
+[[movies]]
 index = 1217
 name = "四季之人"
 date = "2026-12-31"
